@@ -1,0 +1,10 @@
+gradio==4.44.1
+websockets==11.0.3
+beautifulsoup4
+newspaper3k
+nltk
+transformers
+torch
+langdetect
+requests
+lxml
